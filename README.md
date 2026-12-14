@@ -15,13 +15,14 @@ Each kind of content lives in its own small file in `data/`. Edit that file, the
 | `data/people.json` | Current members, alumni and the note to prospective students |
 | `data/teaching.json` | Courses taught and curriculum development |
 
-Leave a field as `null` and the page shows a dashed "To add" marker where it would appear.
+Leave a field as `null` and the page leaves it out. Fill it in, for example a project's `outcomes` or a paper's `pdf`, and it appears.
 
 ## Layout
 
 - `assets/theme.css` holds the Monograph style.
 - `assets/site.js` renders each page from the data files.
 - Images go in `assets/img/`.
+- `assets/McGough_CV.pdf` is a copy of `vitas/cv/out/McGough_CV.pdf`. After you rebuild the CV, copy it here again so the site doesn't serve an old version.
 
 ## Previewing locally
 

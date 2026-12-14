@@ -31,7 +31,6 @@ h2::before{content:'';display:inline-block;width:9px;height:9px;background:var(-
 h3{font-size:18px;font-weight:700}
 p{max-width:68ch}
 .lede{color:var(--mut);font-size:17px;margin:0}
-.todo{display:inline-block;font-size:13px;line-height:1.5;border:1px dashed var(--line);padding:1px 8px;color:var(--mut)}
 .err{border:1px solid var(--line);padding:12px 16px}
 
 /* home */
