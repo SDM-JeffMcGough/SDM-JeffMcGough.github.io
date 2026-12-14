@@ -20,10 +20,6 @@
       "text": "Machine learning, evolutionary algorithms, particle and swarm methods, numerical methods for reaction–diffusion equations, parallel computing, hybrid methods for nonlinear systems."
     },
     {
-      "area": "Biomedical AI",
-      "text": "Computation on protected biomedical data; AI in cardiovascular disease."
-    },
-    {
       "area": "Robotics",
       "text": "Autonomy, SLAM, computer vision."
     },
