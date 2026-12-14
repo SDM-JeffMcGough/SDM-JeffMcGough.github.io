@@ -1,0 +1,249 @@
+{
+  "courses": [
+    {
+      "institution": "South Dakota School of Mines and Technology",
+      "list": [
+        [
+          "CSC 110",
+          "Introduction to Computer Science"
+        ],
+        [
+          "CSC 111",
+          "Introduction to Programming"
+        ],
+        [
+          "CSC 150",
+          "Introduction to C++"
+        ],
+        [
+          "CSC 410/510",
+          "Parallel Computing"
+        ],
+        [
+          "CSC 415/515",
+          "Introduction to Robotics"
+        ],
+        [
+          "CSC 416/516",
+          "Introduction to Autonomous Systems"
+        ],
+        [
+          "CSC 448/548",
+          "Machine Learning"
+        ],
+        [
+          "CSC 456",
+          "Operating Systems"
+        ],
+        [
+          "CSC 465/467",
+          "Senior Design I/II"
+        ],
+        [
+          "CSC 492",
+          "Topics: Software Innovation and Entrepreneurship; Natural Computing"
+        ],
+        [
+          "CSC 772",
+          "Advanced Operating Systems — Real-Time OS"
+        ],
+        [
+          "CSC 773",
+          "Parallel and Distributed Systems"
+        ],
+        [
+          "EE 690",
+          "Seminar"
+        ],
+        [
+          "Math 123/125/225",
+          "Calculus I, II, III"
+        ],
+        [
+          "Math 332",
+          "Partial Differential Equations"
+        ],
+        [
+          "Math 373",
+          "Applied Numerical Analysis"
+        ],
+        [
+          "Math 431",
+          "Dynamical Systems"
+        ],
+        [
+          "Math 451",
+          "Mathematical Modeling"
+        ],
+        [
+          "Math 471",
+          "Numerical Analysis"
+        ]
+      ]
+    },
+    {
+      "institution": "University of Nevada, Reno",
+      "list": [
+        [
+          "Math 176",
+          "Business Calculus"
+        ],
+        [
+          "Math 181/182/283",
+          "Calculus I, II, III"
+        ],
+        [
+          "Math 285",
+          "Ordinary Differential Equations"
+        ],
+        [
+          "Math 423/623",
+          "Partial Differential Equations"
+        ],
+        [
+          "Math 483/683",
+          "Numerical Analysis"
+        ],
+        [
+          "Math 761/762",
+          "Methods in Applied Mathematics I, II"
+        ],
+        [
+          "Math 780",
+          "Topics: Applied Functional Analysis I, II"
+        ]
+      ]
+    },
+    {
+      "institution": "University of Utah",
+      "list": [
+        [
+          "Math 101",
+          "Elementary Algebra"
+        ],
+        [
+          "Math 105",
+          "College Algebra"
+        ],
+        [
+          "Math 112",
+          "Calculus II"
+        ],
+        [
+          "Math 351",
+          "Ordinary Differential Equations"
+        ],
+        [
+          "Math 352",
+          "Linear Algebra"
+        ],
+        [
+          "Math 353",
+          "Partial Differential Equations"
+        ],
+        [
+          "Math 373",
+          "Applied Linear Algebra"
+        ]
+      ]
+    }
+  ],
+  "curriculum": [
+    {
+      "years": "2026",
+      "text": "EECS Pro experiential-learning pilot: design-course sequence across the six EECS B.S. programs"
+    },
+    {
+      "years": "2026",
+      "text": "Clean-sheet four-semester engineering mathematics sequence for CENG, CS, DSE and EE (in development)"
+    },
+    {
+      "years": "2023–2024",
+      "text": "EE 120: Introduction to Electrical Engineering"
+    },
+    {
+      "years": "2020",
+      "text": "CSC 170: Programming for Engineers and Scientists (curriculum development)"
+    },
+    {
+      "years": "2017",
+      "text": "Software Innovation and Entrepreneurship (CSC 492 topics)"
+    },
+    {
+      "years": "2015–2018",
+      "text": "Natural Computing (CSC 492 topics, then CSC 449/549)"
+    },
+    {
+      "years": "2013–2021",
+      "text": "CSC 415/515 Introduction to Robotics: complete rework for CS majors, including writing the textbook"
+    },
+    {
+      "years": "2012",
+      "text": "CSC 111: Introduction to Programming (new course)"
+    },
+    {
+      "years": "2012",
+      "text": "CSC 110: Introduction to Computer Science (new course)"
+    },
+    {
+      "years": "2010",
+      "text": "CSC 416/516: Introduction to Autonomous Systems (new course)"
+    },
+    {
+      "years": "2009",
+      "text": "CSC 415/515: Introduction to Robotics (new course)"
+    },
+    {
+      "years": "2009",
+      "text": "CSC 465/467: Senior Design I & II (reworked into a two-semester sequence)"
+    },
+    {
+      "years": "2007",
+      "text": "CSC 150: Introduction to C++, robotics-based"
+    },
+    {
+      "years": "2005",
+      "text": "CSC 448/548: Introduction to Machine Learning (new course)"
+    },
+    {
+      "years": "2005",
+      "text": "CSC 410: Parallel Computing (revision)"
+    },
+    {
+      "years": "2003",
+      "text": "CSC 472: Parallel Computing (revision)"
+    },
+    {
+      "years": "2001–2002",
+      "text": "Math 451: Mathematical Modeling (new course)"
+    },
+    {
+      "years": "2000–2001",
+      "text": "CSC 773: Parallel and Distributed Computing (revision)"
+    },
+    {
+      "years": "1999–2001",
+      "text": "B.S. in Applied and Computational Mathematics (developed with K. Riley)"
+    },
+    {
+      "years": "1997–1998",
+      "text": "Math 483/683 and 484/684: Numerical Methods I & II, UNR (new courses)"
+    },
+    {
+      "years": "1996–1997",
+      "text": "Math 761/762: Applied Math I & II — Nonlinear PDE and Modeling; Variational Methods, UNR (new courses)"
+    },
+    {
+      "years": "1995–1998",
+      "text": "Applied mathematics track for the M.S. degree, UNR (with M. Meerschaert)"
+    },
+    {
+      "years": "1995–1996",
+      "text": "Math 780: Applied Functional Analysis, UNR (new course)"
+    },
+    {
+      "years": "1994–1995",
+      "text": "Applied mathematics option for the B.S. degree, UNR (with M. Meerschaert)"
+    }
+  ]
+}

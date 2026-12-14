@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2025",
+    "type": "paper",
+    "text": "“The Heart of Transformation: Exploring Artificial Intelligence in Cardiovascular Disease”, Biomedicines.",
+    "link": "https://doi.org/10.3390/biomedicines13020427"
+  },
+  {
+    "date": "2025",
+    "type": "grant",
+    "text": "South Dakota Biomedical Computation Consortium (SDBCC). SDSMT subaward PI, U.S. Department of Education (via University of South Dakota).",
+    "link": null
+  },
+  {
+    "date": "2024",
+    "type": "grant",
+    "text": "USD/SSOM/SDSMT Collaborative Biomedical Computation Initiative. Co-PI, South Dakota Board of Regents.",
+    "link": null
+  },
+  {
+    "date": "2020",
+    "type": "paper",
+    "text": "“Mobile Fiducial Collaborative Localization and Mapping: Preliminary Results and Future Directions”, USCToMM Symposium on Mechanical Systems and Robotics.",
+    "link": null
+  },
+  {
+    "date": "2019",
+    "type": "paper",
+    "text": "“Neural Networks in Robotics: Application of a Recurrent Neural Network to Robot State Estimation”, Midwest Instructional Computing Symposium (MICS).",
+    "link": null
+  },
+  {
+    "date": "2018",
+    "type": "paper",
+    "text": "“Robotics: An Introductory e-Book for Computer Scientists”, roboscience.org.",
+    "link": null
+  },
+  {
+    "date": "2017",
+    "type": "grant",
+    "text": "Expanding Pathways into Computer Science Across South Dakota. Co-PI, National Science Foundation, Award 1738855 (lead: Black Hills State University).",
+    "link": null
+  },
+  {
+    "date": "2015",
+    "type": "award",
+    "text": "School of Mines CEO Business Plan Competition — Second Place.",
+    "link": null
+  },
+  {
+    "date": "2014",
+    "type": "talk",
+    "text": "Talk: “Replacing Servos with Braking in an Omnidirectional Vehicle”, ASME IMECE 2014, Montreal, Canada.",
+    "link": null
+  },
+  {
+    "date": "2012",
+    "type": "talk",
+    "text": "Talk: “Design and Development of a Vector Thrusting Quadrotor”, ASME IMECE 2012.",
+    "link": null
+  },
+  {
+    "date": "2011",
+    "type": "talk",
+    "text": "Talk: “Multidisciplinary Graduate Engineering Education”, L3 Communications-West.",
+    "link": null
+  },
+  {
+    "date": "2011",
+    "type": "talk",
+    "text": "Invited talk: “Bio-Inspired Computing”, Integrative Genomics Colloquium, Black Hills State University.",
+    "link": null
+  }
+]

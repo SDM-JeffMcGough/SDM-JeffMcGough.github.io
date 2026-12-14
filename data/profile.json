@@ -1,0 +1,43 @@
+{
+  "name": "Jeff McGough",
+  "honorific": "Dr.",
+  "title": "Professor and Department Head",
+  "department": "Department of Electrical Engineering and Computer Science",
+  "institution": "South Dakota Mines",
+  "institution_full": "South Dakota School of Mines and Technology",
+  "address": "501 East St. Joseph Street, Rapid City, SD 57701",
+  "email": "jeff.mcgough@sdsmt.edu",
+  "phone": "(605) 394-2722",
+  "department_url": "https://www.sdsmt.edu/EECS",
+  "github": "https://github.com/SDM-JeffMcGough",
+  "scholar": null,
+  "cv_pdf": null,
+  "photo": "assets/img/jeff-mcgough.jpg",
+  "photo_alt": "Portrait of Jeff McGough outdoors, smiling, wearing glasses and a denim shirt",
+  "interests": [
+    {
+      "area": "Computing",
+      "text": "Machine learning, evolutionary algorithms, particle and swarm methods, numerical methods for reaction–diffusion equations, parallel computing, hybrid methods for nonlinear systems."
+    },
+    {
+      "area": "Biomedical AI",
+      "text": "Computation on protected biomedical data; AI in cardiovascular disease."
+    },
+    {
+      "area": "Robotics",
+      "text": "Autonomy, SLAM, computer vision."
+    },
+    {
+      "area": "Nonlinear Analysis",
+      "text": "Partial differential equations, bifurcation theory, variational methods."
+    }
+  ],
+  "bio": "Jeff McGough is Professor and Head of the Department of Electrical Engineering and Computer Science at the South Dakota School of Mines and Technology, where he has served on the faculty since 1999. Trained as an applied mathematician (Ph.D., University of Utah), his work has moved from nonlinear elliptic PDEs and scientific computing to robotics, autonomy and machine learning, and most recently to biomedical computation as SDSMT lead on the South Dakota Biomedical Computation Consortium. He led SDSMT's robotics graduate programs, wrote an open robotics text for computer scientists, and has launched two technology startups.",
+  "citation_names": [
+    "J. McGough",
+    "Jeff McGough",
+    "Jeffrey S. McGough",
+    "Jeff S. McGough",
+    "J. S. McGough"
+  ]
+}

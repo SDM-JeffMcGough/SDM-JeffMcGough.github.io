@@ -1,0 +1,755 @@
+[
+  {
+    "year": 2025,
+    "month": "Feb",
+    "type": "journal",
+    "authors": "M. A. Chowdhury, R. Rizk, C. Chiu, J. J. Zhang, J. L. Scholl, T. J. Bosch, A. Singh, L. A. Baugh, J. S. McGough, KC Santosh, W. C. W. Chen",
+    "title": "The Heart of Transformation: Exploring Artificial Intelligence in Cardiovascular Disease",
+    "venue": "Biomedicines",
+    "details": "13(2):427",
+    "doi": "10.3390/biomedicines13020427",
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "ai",
+      "biomedical"
+    ]
+  },
+  {
+    "year": 2020,
+    "month": null,
+    "type": "conference",
+    "authors": "J. Lui, R. C. Hoover, J. S. McGough",
+    "title": "Mobile Fiducial Collaborative Localization and Mapping: Preliminary Results and Future Directions",
+    "venue": "USCToMM Symposium on Mechanical Systems and Robotics",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics"
+    ]
+  },
+  {
+    "year": 2019,
+    "month": null,
+    "type": "conference",
+    "authors": "N. Green, S. Naik, A. Campbell, J. Goens, J. McGough",
+    "title": "Neural Networks in Robotics: Application of a Recurrent Neural Network to Robot State Estimation",
+    "venue": "Midwest Instructional Computing Symposium (MICS)",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics",
+      "ai"
+    ]
+  },
+  {
+    "year": 2018,
+    "month": "Aug",
+    "type": "book",
+    "authors": "J. McGough",
+    "title": "Robotics: An Introductory e-Book for Computer Scientists",
+    "venue": "roboscience.org",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics",
+      "education"
+    ]
+  },
+  {
+    "year": 2016,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "D. Nix, J. McGough",
+    "title": "Novel Feature Based Outlier Rejection",
+    "venue": "Midwest Instructional Computing Symposium (MICS)",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "vision",
+      "robotics"
+    ]
+  },
+  {
+    "year": 2016,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "S. Athow, J. McGough",
+    "title": "Using Computer Vision to Assist the Scoring of Modern Fencing",
+    "venue": "Midwest Instructional Computing Symposium (MICS)",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "vision"
+    ]
+  },
+  {
+    "year": 2015,
+    "month": "May",
+    "type": "conference",
+    "authors": "A. Logar, K. Riley, V. Manes, J. McGough",
+    "title": "Using Competitive Programming to Strengthen Programming Skill for Mechanical Engineers",
+    "venue": "Competitive Learning Institute Symposium, Morocco",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "year": 2015,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "K. Riley, A. Logar, J. McGough, V. Manes",
+    "title": "Strengthening Engineering Programming Skills",
+    "venue": "ASEE Rocky Mountain Section Conference, Metropolitan State University of Denver",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "year": 2014,
+    "month": "Nov",
+    "type": "conference",
+    "authors": "J. McGough, M. Bedillion, R. Hoover",
+    "title": "Replacing Servos with Braking in an Omnidirectional Vehicle",
+    "venue": "Proc. ASME International Mechanical Engineering Congress & Exposition (IMECE2014)",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics"
+    ]
+  },
+  {
+    "year": 2014,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "B. Fehrman, J. McGough",
+    "title": "Handling Occlusion with an Inexpensive Array of Cameras",
+    "venue": "IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI), San Diego, CA",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "vision"
+    ]
+  },
+  {
+    "year": 2014,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "B. Fehrman, J. McGough",
+    "title": "Depth Mapping Using a Low-Cost Camera Array",
+    "venue": "IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI), San Diego, CA",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "vision"
+    ]
+  },
+  {
+    "year": 2014,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "B. Fehrman, J. McGough",
+    "title": "Low-Cost Camera Array for Mitigating Lighting Range Effects",
+    "venue": "IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI), San Diego, CA",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "vision"
+    ]
+  },
+  {
+    "year": 2014,
+    "month": "Jun",
+    "type": "conference",
+    "authors": "M. Bedillion, R. C. Hoover, J. McGough",
+    "title": "A Distributed Manipulation Concept Using Selective Braking",
+    "venue": "American Control Conference, Portland, OR",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics"
+    ]
+  },
+  {
+    "year": 2013,
+    "month": "May",
+    "type": "conference",
+    "authors": "P. Gyawali, J. McGough",
+    "title": "Simulation of Detecting and Climbing a Ladder for a Humanoid Robot",
+    "venue": "IEEE International Conference on Electro/Information Technology (EIT)",
+    "details": "IEEE Xplore",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics"
+    ]
+  },
+  {
+    "year": 2012,
+    "month": "Nov",
+    "type": "conference",
+    "authors": "D. Brech, J. St. Amand, R. Hoover, J. McGough, M. Bedillion",
+    "title": "Design and Development of a Vector Thrusting Quadrotor for Minimally Induced Pitch and Roll Motions",
+    "venue": "Proc. ASME International Mechanical Engineering Congress & Exposition (IMECE2012)",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics"
+    ]
+  },
+  {
+    "year": 2010,
+    "month": "Nov",
+    "type": "conference",
+    "authors": "J. McGough, R. Hoover",
+    "title": "Intelligent Exploration Based Path Planning",
+    "venue": "IASTED International Conference on Robotics and Applications, Cambridge, MA",
+    "details": "ACTA Press",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics"
+    ]
+  },
+  {
+    "year": 2010,
+    "month": "Jul",
+    "type": "conference",
+    "authors": "J. McGough, A. Christianson, R. Hoover",
+    "title": "Symbolic Computation of Lyapunov Functions Using Evolutionary Algorithms",
+    "venue": "IASTED Conference on Control and Applications, Banff, Canada",
+    "details": "ACTA Press",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing",
+      "ai"
+    ]
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "J. Adkins, J. McGough",
+    "title": "The Use of Versatile Robotic Systems for the Delivery of Computer Science Concepts",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "robotics",
+      "education"
+    ]
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "A. Christianson, J. McGough",
+    "title": "Symbolic Computation Using Grammatical Evolution",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing",
+      "ai"
+    ]
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "T. Haugen, J. McGough",
+    "title": "Artificial Neural Network Evolutionary Algorithm (ANNEVA)",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "A. Logar, E. Corwin, J. McGough, W. Arbegast, E. Boldsaikhan",
+    "title": "Detecting Wormholes in Friction Stir Welds from Welding Feedback Data",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "year": 2007,
+    "month": "Jan",
+    "type": "conference",
+    "authors": "J. McGough, A. Christianson",
+    "title": "Grammatical Evolution",
+    "venue": "National Conference on Recent Advancement in Information Technology, India (invited paper)",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing",
+      "ai"
+    ]
+  },
+  {
+    "year": 2007,
+    "month": "Feb",
+    "type": "conference",
+    "authors": "E. Boldsaikhan, E. Corwin, A. Logar, J. McGough, W. Arbegast",
+    "title": "Phase Space Analysis of Friction Stir Weld Quality",
+    "venue": "TMS 2007: Linking Science and Technology for Global Solutions, Orlando, FL",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "year": 2007,
+    "month": "Feb",
+    "type": "conference",
+    "authors": "E. Boldsaikhan, E. Corwin, A. Logar, J. McGough, W. Arbegast",
+    "title": "Real-Time Classification of Friction Stir Weld Quality",
+    "venue": "TMS 2007: Linking Science and Technology for Global Solutions, Orlando, FL",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "year": 2005,
+    "month": null,
+    "type": "journal",
+    "authors": "J. McGough, J. Mortensen, G. Stubbendieck, C. Rickett",
+    "title": "Domain Geometry and the Pohozaev Identity",
+    "venue": "Electronic Journal of Differential Equations",
+    "details": "Vol. 2005, No. 32",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 2005,
+    "month": null,
+    "type": "journal",
+    "authors": "J. McGough, K. Riley",
+    "title": "Reaction–Diffusion Systems Arising in Chemical Kinetics",
+    "venue": "Applied Mathematics and Computation",
+    "details": "163:1–16",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde",
+      "computing"
+    ]
+  },
+  {
+    "year": 2005,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "D. Rausch, J. McGough",
+    "title": "Finding Analytic Solutions to Equations Using Genetic Programming and Predator–Prey Dynamics",
+    "venue": "Midwest Instructional Computing Symposium, Eau Claire, WI",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing",
+      "ai"
+    ]
+  },
+  {
+    "year": 2004,
+    "month": "Feb",
+    "type": "journal",
+    "authors": "J. McGough, K. Riley",
+    "title": "Pattern Formation in the Gray–Scott Model",
+    "venue": "Nonlinear Analysis: Real World Applications",
+    "details": "5:105–121",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 2003,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "A. Poondla, H. Liu, J. McGough",
+    "title": "Scientific Computing Tool",
+    "venue": "Midwest Instructional Computing Symposium, Duluth, MN",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing"
+    ]
+  },
+  {
+    "year": 2003,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "P. Gasper, C. Herbst, J. McGough, C. Rickett, G. Stubbendieck",
+    "title": "Automatic Parallelization of Sequential C Code",
+    "venue": "Midwest Instructional Computing Symposium, Duluth, MN",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing"
+    ]
+  },
+  {
+    "year": 2003,
+    "month": "Apr",
+    "type": "conference",
+    "authors": "N. Sachs, J. McGough",
+    "title": "Hybrid Process Farm/Work Pool Implementation in a Distributed Environment Using MPI",
+    "venue": "Midwest Instructional Computing Symposium, Duluth, MN",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing"
+    ]
+  },
+  {
+    "year": 2003,
+    "month": "Oct",
+    "type": "journal",
+    "authors": "J. McGough, J. Mortensen",
+    "title": "Pohozaev Obstructions on Non-Starlike Domains",
+    "venue": "Calculus of Variations and Partial Differential Equations",
+    "details": "18(2)",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 2001,
+    "month": "Oct",
+    "type": "conference",
+    "authors": "M. S. Fadali, J. Johnson, J. Mortensen, J. McGough",
+    "title": "A Web-Based Testing System with Dynamic Question Generation",
+    "venue": "Frontiers in Education, Reno, NV",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "year": 2001,
+    "month": "Oct",
+    "type": "conference",
+    "authors": "M. S. Fadali, J. Johnson, J. Mortensen, J. McGough",
+    "title": "On-line Engineering Mathematics Testing and Assessment",
+    "venue": "Frontiers in Education, Reno, NV",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "year": 2001,
+    "month": null,
+    "type": "report",
+    "authors": "D. Boucher, J. McGough",
+    "title": "SATS: Sun Advanced Tool Set, User Guide",
+    "venue": "Sun Microsystems",
+    "details": "225 pp. on parallelization, optimization and profiling tools for multithreaded applications",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "computing"
+    ]
+  },
+  {
+    "year": 2000,
+    "month": "Oct",
+    "type": "conference",
+    "authors": "M. S. Fadali, J. Johnson, J. Mortensen, J. McGough",
+    "title": "A New On-line Testing and Remediation Strategy for Engineering Mathematics",
+    "venue": "Frontiers in Education, Kansas City, MO",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "year": 2000,
+    "month": null,
+    "type": "journal",
+    "authors": "J. McGough, K. Schmitt",
+    "title": "Applications of Variational Identities to Quasilinear Elliptic Differential Equations",
+    "venue": "Mathematical and Computer Modelling",
+    "details": "32:661–673",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 2000,
+    "month": "Nov",
+    "type": "conference",
+    "authors": "J. Johnson, M. S. Fadali, J. McGough, J. Mortensen",
+    "title": "Online Testing of Mathematics for Engineers",
+    "venue": "International Conference on Technology in Collegiate Mathematics, Atlanta, GA",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "education"
+    ]
+  },
+  {
+    "year": 1998,
+    "month": null,
+    "type": "journal",
+    "authors": "J. McGough",
+    "title": "Numerical Continuation and the Gelfand Problem",
+    "venue": "Applied Mathematics and Computation",
+    "details": "89:225–239",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde",
+      "computing"
+    ]
+  },
+  {
+    "year": 1996,
+    "month": null,
+    "type": "journal",
+    "authors": "J. McGough",
+    "title": "Nonexistence and Uniqueness in Semilinear Elliptic Systems",
+    "venue": "Differential Equations and Dynamical Systems",
+    "details": "4(2):157–176",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 1994,
+    "month": null,
+    "type": "journal",
+    "authors": "J. McGough",
+    "title": "On Solution Continua of Supercritical Quasilinear Elliptic Problems",
+    "venue": "Differential and Integral Equations",
+    "details": "7(5/6):1453–1471",
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 1993,
+    "month": null,
+    "type": "thesis",
+    "authors": "J. McGough",
+    "title": "On Solution Continua in Quasilinear Elliptic Problems",
+    "venue": "Ph.D. thesis, University of Utah",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": [
+      "pde"
+    ]
+  },
+  {
+    "year": 2014,
+    "month": "Jul",
+    "type": "poster",
+    "authors": "J. Brackins, J. McGough",
+    "title": "Smartphone Application Development for Reading Nanoparticle-Based Inks",
+    "venue": "South Dakota EPSCoR Meeting, Pierre, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": []
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "poster",
+    "authors": "F. Balk, P. Dadah, J. McGough",
+    "title": "The Mars Rover Mockup",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": []
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "poster",
+    "authors": "C. Spronk, D. Long, S. Mann, J. McGough",
+    "title": "Mammoth Site Interactive Map Kiosk Software",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": []
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "poster",
+    "authors": "J. Job, N. Walker, K. Koons, J. McGough",
+    "title": "Software Development Collaboration Application",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": []
+  },
+  {
+    "year": 2009,
+    "month": "Apr",
+    "type": "poster",
+    "authors": "B. Riske, L. Jacobs, J. McGough",
+    "title": "ARMbot GUI CodeBlocks Integration",
+    "venue": "Midwest Instructional Computing Symposium, Rapid City, SD",
+    "details": null,
+    "doi": null,
+    "url": null,
+    "pdf": null,
+    "code": null,
+    "tags": []
+  }
+]

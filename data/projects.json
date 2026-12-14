@@ -1,0 +1,357 @@
+[
+  {
+    "title": "South Dakota Biomedical Computation Consortium (SDBCC)",
+    "sponsor": "U.S. Department of Education (via University of South Dakota)",
+    "years": "2025",
+    "role": "SDSMT subaward PI",
+    "team": "W. Chen, KC Santosh, J. McGough",
+    "outcomes": null,
+    "tags": [
+      "biomedical",
+      "ai"
+    ],
+    "current": true
+  },
+  {
+    "title": "USD/SSOM/SDSMT Collaborative Biomedical Computation Initiative",
+    "sponsor": "South Dakota Board of Regents",
+    "years": "2024",
+    "role": "co-PI",
+    "team": "W. Chen, KC Santosh, J. McGough",
+    "outcomes": null,
+    "tags": [
+      "biomedical",
+      "ai"
+    ],
+    "current": true
+  },
+  {
+    "title": "USAF-AETC / SDSMT Partnership in VR Pilot Training",
+    "sponsor": "U.S. Air Force AETC",
+    "years": "2019",
+    "role": null,
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "vr"
+    ],
+    "current": false
+  },
+  {
+    "title": "Expanding Pathways into Computer Science Across South Dakota",
+    "sponsor": "National Science Foundation, Award 1738855 (lead: Black Hills State University)",
+    "years": "2017",
+    "role": "co-PI",
+    "team": "PI B. Sayler; co-PIs U. Marcus, J. McGough, J. Apaza, M. Austin",
+    "outcomes": null,
+    "tags": [
+      "education",
+      "broadening"
+    ],
+    "current": false
+  },
+  {
+    "title": "Augmented Education",
+    "sponsor": "Mobile Computing Grant (March 2017)",
+    "years": "2017",
+    "role": null,
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "vr",
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "Proof of Concept Loan",
+    "sponsor": "State of South Dakota",
+    "years": "2015",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "entrepreneurship"
+    ],
+    "current": false
+  },
+  {
+    "title": "Pathways to STEM (renewal)",
+    "sponsor": "NASA",
+    "years": "2014",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "Expanding Pathways into Computer Science",
+    "sponsor": "National Science Foundation, Award 1441080 (lead: Black Hills State University)",
+    "years": "2014",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "education",
+      "broadening"
+    ],
+    "current": false
+  },
+  {
+    "title": "Encouraging Participation of Women in Computer Science",
+    "sponsor": "SDBOR Mobile Computing Grant",
+    "years": "2012",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "education",
+      "broadening"
+    ],
+    "current": false
+  },
+  {
+    "title": "Graduate Student Support",
+    "sponsor": "L3 Communications-West",
+    "years": "2012",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "CSR Lab Enhancement",
+    "sponsor": "L3 Communications-West",
+    "years": "2012",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Design and Development of a Cooperative UGV/UAV Team",
+    "sponsor": "NASA Space Grant, Project Innovation Grant",
+    "years": "2011",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "FRANC: Design and Fabrication of a Search-for-Life Autonomous Underwater Vehicle and Its Satellite Relay Simulator",
+    "sponsor": "NASA Space Grant",
+    "years": "2011",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Graduate Student Support",
+    "sponsor": "L3 Communications-West",
+    "years": "2011",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "RIAS–Industry Collaboration",
+    "sponsor": "L3 Communications",
+    "years": "2011",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Submersible",
+    "sponsor": "NASA SD Space Grant Consortium",
+    "years": "2010",
+    "role": null,
+    "team": "PIs C. Tolle, J. McGough",
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Pathways to STEM (441007)",
+    "sponsor": "NASA-CDC",
+    "years": "2010",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "Graduate Student Support",
+    "sponsor": "L3 Communications-West",
+    "years": "2010",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Lunabotics",
+    "sponsor": "NASA SD Space Grant Consortium",
+    "years": "2010",
+    "role": null,
+    "team": "PIs J. Ash, M. Batchelder, J. McGough",
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Automated Differential Equation-Based Identification",
+    "sponsor": "Idaho National Laboratory",
+    "years": "2009",
+    "role": "co-PI",
+    "team": "PIs L. Shunn (INL), C. Tolle (INL/SDSMT); co-PIs J. Christophersen (INL), J. McGough (SDSMT)",
+    "outcomes": null,
+    "tags": [
+      "computing"
+    ],
+    "current": false
+  },
+  {
+    "title": "RIAS–Industry Collaboration",
+    "sponsor": "L3 Communications-West",
+    "years": "2009",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Student Projects",
+    "sponsor": "L3 Communications-West",
+    "years": "2009",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "INSPIRE",
+    "sponsor": "NASA SD Space Grant Consortium",
+    "years": "2009",
+    "role": null,
+    "team": "PIs J. McGough, T. Logar, E. Corwin",
+    "outcomes": null,
+    "tags": [
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "Senior Design",
+    "sponsor": "NASA SD Space Grant Consortium",
+    "years": "2009",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "IRI — Senior Design",
+    "sponsor": "NASA SD Space Grant Consortium",
+    "years": "2008",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics",
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "IRI — Interdisciplinary Robotics Initiative",
+    "sponsor": "NASA SD Space Grant Consortium",
+    "years": "2007",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "robotics"
+    ],
+    "current": false
+  },
+  {
+    "title": "Scientific Computing Tool Kit",
+    "sponsor": "Sun Microsystems Collaborative Research Award",
+    "years": "2002–2004",
+    "role": "PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "computing"
+    ],
+    "current": false
+  },
+  {
+    "title": "Web-Based Mathematics Testing and Assessment Program",
+    "sponsor": "National Science Foundation, DUE-9980687",
+    "years": "2000–2001",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "education"
+    ],
+    "current": false
+  },
+  {
+    "title": "Sun Advanced Tool Set",
+    "sponsor": "Sun Microsystems Collaborative Research Award",
+    "years": "1999–2002",
+    "role": "co-PI",
+    "team": null,
+    "outcomes": null,
+    "tags": [
+      "computing"
+    ],
+    "current": false
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "current": [],
+  "alumni": [
+    {
+      "name": "Steven Huerta",
+      "degree": null,
+      "year": null,
+      "now": "SDSMT"
+    },
+    {
+      "name": "Stephanie Athow",
+      "degree": null,
+      "year": null,
+      "now": "SDSMT"
+    },
+    {
+      "name": "Dan Nix",
+      "degree": null,
+      "year": null,
+      "now": "LANL"
+    },
+    {
+      "name": "Lisa Woody",
+      "degree": null,
+      "year": null,
+      "now": "BHISS"
+    },
+    {
+      "name": "Joseph Lillo",
+      "degree": null,
+      "year": null,
+      "now": "BHISS"
+    },
+    {
+      "name": "Scott Logan",
+      "degree": null,
+      "year": null,
+      "now": "Microsoft"
+    },
+    {
+      "name": "Brian Fehrman",
+      "degree": null,
+      "year": null,
+      "now": "Raven Industries"
+    },
+    {
+      "name": "Prashanta Gyawali",
+      "degree": null,
+      "year": null,
+      "now": "Stryker Mako"
+    },
+    {
+      "name": "Alan Christianson",
+      "degree": null,
+      "year": null,
+      "now": "Golden West"
+    },
+    {
+      "name": "Pat Schaefer",
+      "degree": null,
+      "year": null,
+      "now": "Microsoft"
+    },
+    {
+      "name": "Tyler Haugen",
+      "degree": null,
+      "year": null,
+      "now": null
+    },
+    {
+      "name": "Tim Goodman",
+      "degree": null,
+      "year": null,
+      "now": null
+    },
+    {
+      "name": "Anand Tiwari",
+      "degree": null,
+      "year": null,
+      "now": "EchoStar"
+    },
+    {
+      "name": "Chris Rickett",
+      "degree": null,
+      "year": null,
+      "now": "LANL"
+    },
+    {
+      "name": "Don Lambert",
+      "degree": null,
+      "year": null,
+      "now": "Garmin"
+    }
+  ],
+  "prospective": "I advise graduate students in computing, robotics and applied mathematics, including students in the EECS Ph.D. programs in Data Science and Engineering and in Electrical Engineering. If you are interested in machine learning, autonomy, scientific computing or biomedical computation, email me a short description of your interests and your CV."
+}
