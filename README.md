@@ -12,7 +12,7 @@ Each kind of content lives in its own small file in `data/`. Edit that file, the
 | `data/news.json` | News feed. Each item has a `type`: `paper`, `grant`, `student`, `award` or `talk` |
 | `data/projects.json` | One entry per funded project. Projects marked `"current": true` are listed first |
 | `data/publications.json` | Publications. Fill in `doi`, `pdf` and `code` where you have them |
-| `data/people.json` | Current members, alumni and the note to prospective students |
+| `data/people.json` | Current members, graduate students advised (the `alumni` list) and the note to prospective students |
 | `data/teaching.json` | Courses taught and curriculum development |
 
 Leave a field as `null` and the page leaves it out. Fill it in, for example a project's `outcomes` or a paper's `pdf`, and it appears.

@@ -112,7 +112,7 @@ const pages = {
     main.innerHTML = `<h1>Research group</h1><p class="lede">Graduate students in computing, robotics and applied mathematics.</p>
       ${g.current.length ? `<h2>Current members</h2><table class="stack"><thead><tr><th>Name</th><th>Program</th><th>Topic</th></tr></thead><tbody>
         ${g.current.map(m => `<tr><td>${esc(m.name)}</td><td>${esc(m.program)}</td><td>${esc(m.topic)}</td></tr>`).join('')}</tbody></table>` : ''}
-      <h2>Alumni</h2>
+      <h2>Graduate students advised</h2>
       <table class="stack"><thead><tr><th>Name</th>${deg ? '<th>Degree</th>' : ''}<th>Now at</th></tr></thead><tbody>
         ${g.alumni.map(a => `<tr><td>${esc(a.name)}</td>${deg ? `<td>${a.degree ? esc(a.degree + (a.year ? ' ' + a.year : '')) : ''}</td>` : ''}<td>${a.now ? esc(a.now) : ''}</td></tr>`).join('')}
       </tbody></table>
