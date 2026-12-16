@@ -22,7 +22,7 @@ Leave a field as `null` and the page leaves it out. Fill it in, for example a pr
 - `assets/theme.css` holds the Monograph style.
 - `assets/site.js` renders each page from the data files.
 - Images go in `assets/img/`.
-- `assets/McGough_CV.pdf` is a copy of `vitas/cv/out/McGough_CV.pdf`. After you rebuild the CV, copy it here again so the site doesn't serve an old version.
+- `assets/McGough_CV.pdf` and most of `data/` are generated from the CV repo (SDM-JeffMcGough/cv). A CV push opens a pull request here; merge it to publish. See CLAUDE.md for which fields the site owns.
 
 ## Previewing locally
 
